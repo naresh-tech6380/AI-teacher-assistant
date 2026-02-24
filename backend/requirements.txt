@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-jose
+passlib
+bcrypt
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+google-genai
+requests
